@@ -1,0 +1,15 @@
+{
+  "code": "7290000000002",
+  "status": 1,
+  "status_verbose": "product found",
+  "product": {
+    "product_name": "לחם אחיד",
+    "brands": "אנג'ל",
+    "ingredients_text": "קמח חיטה, מים",
+    "allergens_tags": ["en:gluten"],
+    "traces_tags": ["en:sesame"],
+    "nutriments": {
+      "energy-kcal_100g": 250
+    }
+  }
+}

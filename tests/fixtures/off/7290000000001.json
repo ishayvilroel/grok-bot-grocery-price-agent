@@ -1,0 +1,17 @@
+{
+  "code": "7290000000001",
+  "status": 1,
+  "status_verbose": "product found",
+  "product": {
+    "product_name_he": "חלב תנובה 3%",
+    "brands": "תנובה",
+    "ingredients_text_he": "חלב מפוסטר",
+    "ingredients_text": "milk",
+    "allergens_tags": ["en:milk"],
+    "traces_tags": [],
+    "nutriments": {
+      "energy-kcal_100g": 60,
+      "proteins_100g": 3.3
+    }
+  }
+}

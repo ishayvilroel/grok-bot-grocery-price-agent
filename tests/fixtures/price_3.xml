@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+  <ChainId>7290876100000</ChainId>
+  <SubChainId>001</SubChainId>
+  <StoreId>003</StoreId>
+  <Products>
+    <Product>
+      <ItemCode>7290000000001</ItemCode>
+      <ItemNm>חלב תנובה 3%</ItemNm>
+      <ItemPrice>9.00</ItemPrice>
+      <ItemStatus>1</ItemStatus>
+    </Product>
+  </Products>
+</Root>

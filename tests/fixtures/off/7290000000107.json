@@ -1,0 +1,29 @@
+{
+  "code": "7290000000107",
+  "status": 1,
+  "status_verbose": "product found",
+  "product": {
+    "code": "7290000000107",
+    "product_name": "Milk 3%",
+    "product_name_he": "חלב 3%",
+    "product_name_en": "Milk",
+    "brands": "תנובה",
+    "ingredients_text_he": "חלב מפוסטר, ויטמין D",
+    "ingredients_text": "lait, vitamine D",
+    "ingredients_text_en": "pasteurised milk, vitamin D",
+    "allergens_tags": ["en:milk", "en:gluten"],
+    "traces_tags": ["en:nuts", "en:soybeans"],
+    "nutriments": {
+      "energy-kcal_100g": 64,
+      "proteins_100g": 3.4,
+      "carbohydrates_100g": 4.8,
+      "sugars_100g": 4.8,
+      "fat_100g": 3,
+      "saturated-fat_100g": 1.9,
+      "fiber_100g": 0,
+      "salt_100g": 0.1,
+      "sodium_100g": 0.04,
+      "energy_100g": 268
+    }
+  }
+}

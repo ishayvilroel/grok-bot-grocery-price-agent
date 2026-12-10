@@ -1,0 +1,15 @@
+{
+  "code": "7290000000121",
+  "status": 1,
+  "status_verbose": "product found",
+  "product": {
+    "code": "7290000000121",
+    "product_name": "",
+    "product_name_en": "Olive oil",
+    "brands": "Example",
+    "ingredients_text_en": "olive oil",
+    "allergens_tags": [],
+    "traces_tags": ["en:peanuts"],
+    "nutriments": {}
+  }
+}

@@ -1,0 +1,35 @@
+# Sample settings for public grocery data.
+# ILGP_DB overrides [database].path. ILGP_CONFIG or --config selects a config file.
+
+# Chain keys to skip, for example ["cofix", "yellow"].
+disabled_chains = []
+
+[database]
+path = ""
+
+# Days of downloaded XML/gzip to keep under data/raw/<date>/. 0 disables retention.
+keep_raw_days = 2
+
+[home]
+chain = "shufersal"
+store_id = "1"
+label = "My home branch"
+
+[region]
+# Include the Hebrew and English spellings used in chains' Stores files.
+cities = ["Tel Aviv", "תל אביב"]
+# Include the city codes used in Stores files that identify cities by code.
+city_ids = ["5000"]
+
+[http]
+timeout_seconds = 40
+retries = 3
+delay_seconds = 0.8
+
+[priceil]
+# Optional anonymous supplement.
+enabled = false
+base_url = "https://priceil.dev/api"
+
+[ingredients]
+sekershook = false

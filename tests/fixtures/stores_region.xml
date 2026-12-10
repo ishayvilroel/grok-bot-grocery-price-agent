@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+  <ChainId>7290027600007</ChainId>
+  <Stores>
+    <Store>
+      <StoreId>001</StoreId>
+      <SubChainId>001</SubChainId>
+      <StoreName>שלי סניף א</StoreName>
+      <Address>רחוב לדוגמה 1</Address>
+      <City>תל אביב</City>
+      <CityId>5000</CityId>
+      <ZipCode>1000000</ZipCode>
+    </Store>
+    <Store>
+      <StoreId>2</StoreId>
+      <SubChainId>001</SubChainId>
+      <StoreName>אקספרס סניף ב</StoreName>
+      <Address>רחוב לדוגמה 2</Address>
+      <City>תל-אביב</City>
+    </Store>
+    <Store>
+      <StoreId>055</StoreId>
+      <SubChainId>001</SubChainId>
+      <StoreName>Haifa sample branch</StoreName>
+      <Address>Sample Street 3</Address>
+      <City>Hai'fa</City>
+    </Store>
+    <Store>
+      <StoreId>077</StoreId>
+      <SubChainId>001</SubChainId>
+      <StoreName>numeric city code</StoreName>
+      <Address>Sample Street 4</Address>
+      <City>4000</City>
+    </Store>
+    <Store>
+      <StoreId>012</StoreId>
+      <SubChainId>001</SubChainId>
+      <StoreName>English spelling</StoreName>
+      <Address>Sample Street 5</Address>
+      <City>Tel Aviv</City>
+    </Store>
+    <Store>
+      <StoreId>099</StoreId>
+      <SubChainId>001</SubChainId>
+      <StoreName>Jerusalem sample branch</StoreName>
+      <Address>Sample Street 6</Address>
+      <City>ירושלים</City>
+      <CityId>3000</CityId>
+    </Store>
+    <Store>
+      <StoreId>016</StoreId>
+      <SubChainId>001</SubChainId>
+      <StoreName>Tel Aviv sample branch</StoreName>
+      <Address>Sample Street 7</Address>
+      <City>באר שבע</City>
+      <CityId>9000</CityId>
+    </Store>
+  </Stores>
+</Root>

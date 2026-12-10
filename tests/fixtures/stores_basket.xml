@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+  <ChainId>7290027600007</ChainId>
+  <SubChainId>001</SubChainId>
+  <Stores>
+    <Store>
+      <StoreId>001</StoreId>
+      <SubChainId>001</SubChainId>
+      <StoreName>שלי סניף א</StoreName>
+      <Address>רחוב לדוגמה 1</Address>
+      <City>תל אביב</City>
+      <CityId>5000</CityId>
+    </Store>
+    <Store>
+      <StoreId>2</StoreId>
+      <SubChainId>001</SubChainId>
+      <StoreName>אקספרס סניף ב</StoreName>
+      <Address>רחוב לדוגמה 2</Address>
+      <City>תל-אביב</City>
+    </Store>
+    <Store>
+      <StoreId>099</StoreId>
+      <SubChainId>001</SubChainId>
+      <StoreName>סניף חיפה</StoreName>
+      <City>חיפה</City>
+      <CityId>4000</CityId>
+    </Store>
+  </Stores>
+</Root>

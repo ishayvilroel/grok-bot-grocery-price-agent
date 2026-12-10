@@ -1,0 +1,269 @@
+{
+  "ranking": "club",
+  "lines": [
+    {
+      "input": "תנובה חלב 2",
+      "query": "תנובה חלב",
+      "qty": "2",
+      "barcode": "7290000000001",
+      "name": "חלב תנובה 3%",
+      "method": "name",
+      "score": 85.71428571428572,
+      "ambiguous": false,
+      "alternatives": [],
+      "candidates": []
+    },
+    {
+      "input": "7290000000002 1",
+      "query": "7290000000002",
+      "qty": "1",
+      "barcode": "7290000000002",
+      "name": "לחם אחיד פרוס",
+      "method": "barcode",
+      "score": 100.0,
+      "ambiguous": false,
+      "alternatives": [
+        "לחם אחיד פרוס (7290000000002)"
+      ],
+      "candidates": []
+    }
+  ],
+  "unmatched": [],
+  "branches": [
+    {
+      "chain": "shufersal",
+      "chain_name": "שופרסל",
+      "store_id": "1",
+      "subchain_id": "1",
+      "name": "שלי סניף א",
+      "city": "תל אביב",
+      "address": "רחוב לדוגמה 1",
+      "is_home": true,
+      "label": "שופרסל שלי סניף א (1) · My home branch",
+      "found": 2,
+      "items": 2,
+      "regular": "28.00",
+      "promo": "23.00",
+      "club": "20.00",
+      "missing": [],
+      "lines": [
+        {
+          "query": "תנובה חלב",
+          "barcode": "7290000000001",
+          "name": "חלב תנובה 3%",
+          "qty": "2",
+          "missing": false,
+          "by": "name",
+          "ambiguous": false,
+          "score": 85.71428571428572,
+          "candidates": [],
+          "regular": "20.00",
+          "promo": "15.00",
+          "club": "12.00",
+          "applied_promo": "חלב 2 ב-15",
+          "applied_club_promo": "מחיר מועדון",
+          "complex": []
+        },
+        {
+          "query": "7290000000002",
+          "barcode": "7290000000002",
+          "name": "לחם אחיד פרוס",
+          "qty": "1",
+          "missing": false,
+          "by": "barcode",
+          "ambiguous": false,
+          "score": 100.0,
+          "candidates": [],
+          "regular": "8.00",
+          "promo": "8.00",
+          "club": "8.00",
+          "applied_promo": null,
+          "applied_club_promo": null,
+          "complex": [
+            {
+              "description": "קופון לחם",
+              "reason": "coupon",
+              "reason_he": "קופון"
+            },
+            {
+              "description": "הנחת כרטיס אשראי",
+              "reason": "credit-card",
+              "reason_he": "כרטיס אשראי"
+            },
+            {
+              "description": "לחם בהנחה מעל סל",
+              "reason": "basket-threshold",
+              "reason_he": "סף קנייה"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chain": "shufersal",
+      "chain_name": "שופרסל",
+      "store_id": "2",
+      "subchain_id": "1",
+      "name": "אקספרס סניף ב",
+      "city": "תל-אביב",
+      "address": "רחוב לדוגמה 2",
+      "is_home": false,
+      "label": "שופרסל אקספרס סניף ב (2)",
+      "found": 2,
+      "items": 2,
+      "regular": "29.00",
+      "promo": "29.00",
+      "club": "29.00",
+      "missing": [],
+      "lines": [
+        {
+          "query": "תנובה חלב",
+          "barcode": "7290000000001",
+          "name": "חלב תנובה 3%",
+          "qty": "2",
+          "missing": false,
+          "by": "name",
+          "ambiguous": false,
+          "score": 85.71428571428572,
+          "candidates": [],
+          "regular": "24.00",
+          "promo": "24.00",
+          "club": "24.00",
+          "applied_promo": null,
+          "applied_club_promo": null,
+          "complex": []
+        },
+        {
+          "query": "7290000000002",
+          "barcode": "7290000000002",
+          "name": "לחם אחיד פרוס",
+          "qty": "1",
+          "missing": false,
+          "by": "barcode",
+          "ambiguous": false,
+          "score": 100.0,
+          "candidates": [],
+          "regular": "5.00",
+          "promo": "5.00",
+          "club": "5.00",
+          "applied_promo": null,
+          "applied_club_promo": null,
+          "complex": []
+        }
+      ]
+    },
+    {
+      "chain": "freshmarket",
+      "chain_name": "פרשמרקט",
+      "store_id": "3",
+      "subchain_id": "1",
+      "name": "פרשמרקט סניף ג",
+      "city": "תל אביב",
+      "address": "רחוב לדוגמה 3",
+      "is_home": false,
+      "label": "פרשמרקט פרשמרקט סניף ג (3)",
+      "found": 1,
+      "items": 2,
+      "regular": "18.00",
+      "promo": "18.00",
+      "club": "18.00",
+      "missing": [
+        {
+          "barcode": "7290000000002",
+          "name": "לחם אחיד פרוס"
+        }
+      ],
+      "lines": [
+        {
+          "query": "תנובה חלב",
+          "barcode": "7290000000001",
+          "name": "חלב תנובה 3%",
+          "qty": "2",
+          "missing": false,
+          "by": "name",
+          "ambiguous": false,
+          "score": 85.71428571428572,
+          "candidates": [],
+          "regular": "18.00",
+          "promo": "18.00",
+          "club": "18.00",
+          "applied_promo": null,
+          "applied_club_promo": null,
+          "complex": []
+        },
+        {
+          "query": "7290000000002",
+          "barcode": "7290000000002",
+          "name": "לחם אחיד פרוס",
+          "qty": "1",
+          "missing": true,
+          "by": "barcode",
+          "ambiguous": false,
+          "score": 100.0,
+          "candidates": [],
+          "regular": null,
+          "promo": null,
+          "club": null,
+          "applied_promo": null,
+          "applied_club_promo": null,
+          "complex": []
+        }
+      ]
+    }
+  ],
+  "no_price_data": [],
+  "cheapest_single": {
+    "chain": "shufersal",
+    "store_id": "1",
+    "label": "שופרסל שלי סניף א (1) · My home branch",
+    "total": "20.00",
+    "regular": "28.00",
+    "promo": "23.00",
+    "club": "20.00",
+    "found": 2,
+    "items": 2
+  },
+  "cheapest_split": {
+    "found": 2,
+    "items": 2,
+    "regular": "25.00",
+    "promo": "20.00",
+    "club": "17.00",
+    "total": "17.00",
+    "branches": [
+      {
+        "chain": "shufersal",
+        "store_id": "1",
+        "label": "שופרסל שלי סניף א (1) · My home branch"
+      },
+      {
+        "chain": "shufersal",
+        "store_id": "2",
+        "label": "שופרסל אקספרס סניף ב (2)"
+      }
+    ],
+    "assignment": [
+      {
+        "barcode": "7290000000001",
+        "name": "חלב תנובה 3%",
+        "qty": "2",
+        "chain": "shufersal",
+        "store_id": "1",
+        "price": "12.00"
+      },
+      {
+        "barcode": "7290000000002",
+        "name": "לחם אחיד פרוס",
+        "qty": "1",
+        "chain": "shufersal",
+        "store_id": "2",
+        "price": "5.00"
+      }
+    ],
+    "beats_single": true,
+    "saving": "3.00",
+    "same_items_single": "20.00",
+    "added_coverage": 0,
+    "coverage_only": false
+  }
+}

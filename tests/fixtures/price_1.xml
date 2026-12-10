@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+  <ChainId>7290027600007</ChainId>
+  <SubChainId>001</SubChainId>
+  <StoreId>1</StoreId>
+  <Items>
+    <Item>
+      <PriceUpdateDate>2026-11-05 03:00</PriceUpdateDate>
+      <ItemCode>7290000000001</ItemCode>
+      <ItemName>חלב תנובה 3%</ItemName>
+      <ManufacturerName>תנובה</ManufacturerName>
+      <UnitQty>ליטר</UnitQty>
+      <Quantity>1</Quantity>
+      <ItemPrice>10.00</ItemPrice>
+      <ItemStatus>1</ItemStatus>
+    </Item>
+    <Item>
+      <PriceUpdateDate>2026-11-05 03:00</PriceUpdateDate>
+      <ItemCode>7290000000002</ItemCode>
+      <ItemName>לחם אחיד פרוס</ItemName>
+      <ManufacturerName>אנג'ל</ManufacturerName>
+      <UnitQty>יחידה</UnitQty>
+      <Quantity>1</Quantity>
+      <ItemPrice>8.00</ItemPrice>
+      <ItemStatus>1</ItemStatus>
+    </Item>
+    <Item>
+      <ItemCode>7290000000099</ItemCode>
+      <ItemName>לא למכירה</ItemName>
+      <ItemPrice>1.00</ItemPrice>
+      <ItemStatus>0</ItemStatus>
+    </Item>
+  </Items>
+</Root>

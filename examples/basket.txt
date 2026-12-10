@@ -1,0 +1,5 @@
+# One item per line: barcode quantity, or product name followed by quantity.
+# Lines starting with # and blank lines are ignored.
+# Tnuva 3% milk (1 L) and Osem Bamba (80 g).
+7290004131074 2
+7290000066318 1

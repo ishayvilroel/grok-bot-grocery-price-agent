@@ -1,0 +1,17 @@
+{
+  "code": "7290000000138",
+  "status": 1,
+  "status_verbose": "product found",
+  "product": {
+    "code": "7290000000138",
+    "product_name_he": "מים מינרליים",
+    "brands": "נביעות",
+    "ingredients_text_he": "",
+    "ingredients_text": null,
+    "allergens_tags": ["en:none"],
+    "nutriments": {
+      "sodium_100g": 0.01,
+      "proteins_100g": true
+    }
+  }
+}

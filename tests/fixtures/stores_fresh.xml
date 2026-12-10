@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+  <ChainId>7290876100000</ChainId>
+  <Stores>
+    <Store>
+      <StoreID>003</StoreID>
+      <SubChainID>001</SubChainID>
+      <StoreName>פרשמרקט סניף ג</StoreName>
+      <Address>רחוב לדוגמה 3</Address>
+      <City>תל אביב</City>
+      <CityId>5000</CityId>
+    </Store>
+  </Stores>
+</Root>

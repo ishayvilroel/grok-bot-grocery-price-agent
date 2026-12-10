@@ -1,0 +1,51 @@
+name: CI
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install -e '.[dev]'
+      - run: ruff check .
+      - run: pytest
+
+  gitleaks:
+    runs-on: ubuntu-latest
+    env:
+      GITLEAKS_VERSION: '8.24.3'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Download Gitleaks
+        run: |
+          asset="gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          release="https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}"
+          cd "$RUNNER_TEMP"
+          curl --fail --silent --show-error --location --remote-name "$release/$asset"
+          curl --fail --silent --show-error --location --remote-name "$release/gitleaks_${GITLEAKS_VERSION}_checksums.txt"
+          grep -F " $asset" "gitleaks_${GITLEAKS_VERSION}_checksums.txt" | sha256sum --check -
+          tar -xzf "$asset" gitleaks
+      - name: Scan history and tree
+        run: |
+          git rev-parse --verify HEAD >/dev/null
+          "$RUNNER_TEMP/gitleaks" git --redact --no-banner --log-opts="--all" .
+          "$RUNNER_TEMP/gitleaks" dir --redact --no-banner .
+
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/guard_tracked_files.sh

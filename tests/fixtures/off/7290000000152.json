@@ -1,0 +1,16 @@
+{
+  "code": "7290000000152",
+  "status": 1,
+  "status_verbose": "product found",
+  "product": {
+    "code": "7290000000152",
+    "product_name_he": 12,
+    "product_name": "Name",
+    "brands": ["A", "B", 3],
+    "ingredients_text_he": ["nope"],
+    "ingredients_text": "ok text",
+    "allergens_tags": "en:milk",
+    "traces_tags": ["en:soy", 5, "", "soy"],
+    "nutriments": ["bad"]
+  }
+}

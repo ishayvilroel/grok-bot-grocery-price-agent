@@ -1,0 +1,22 @@
+{
+  "code": "7290000000114",
+  "status": 1,
+  "status_verbose": "product found",
+  "product": {
+    "code": "7290000000114",
+    "product_name": "לחם אחיד",
+    "brands": "אנג'ל",
+    "ingredients_text_he": "",
+    "ingredients_text": "קמח, מים, שמרים, מלח",
+    "ingredients_text_en": "   ",
+    "allergens_tags": ["en:gluten"],
+    "traces_tags": [],
+    "nutriments": {
+      "energy-kcal_100g": 250,
+      "proteins_100g": "8.5",
+      "carbohydrates_100g": 50,
+      "sugars_100g": null,
+      "fat_100g": 1.2
+    }
+  }
+}

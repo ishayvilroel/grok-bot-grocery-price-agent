@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+  <ChainId>7290027600007</ChainId>
+  <SubChainId>001</SubChainId>
+  <StoreId>2</StoreId>
+  <Items>
+    <Item>
+      <ItemCode>7290000000001</ItemCode>
+      <ItemName>חלב תנובה 3%</ItemName>
+      <ItemPrice>12.00</ItemPrice>
+      <ItemStatus>1</ItemStatus>
+    </Item>
+    <Item>
+      <ItemCode>7290000000002</ItemCode>
+      <ItemName>לחם אחיד פרוס</ItemName>
+      <ItemPrice>5.00</ItemPrice>
+      <ItemStatus>1</ItemStatus>
+    </Item>
+  </Items>
+</Root>
